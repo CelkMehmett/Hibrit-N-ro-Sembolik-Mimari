@@ -1,0 +1,52 @@
+{
+  "txn_type_to_idx": {
+    "transfer": 0,
+    "payment": 1,
+    "cash_withdrawal": 2,
+    "card_purchase": 3
+  },
+  "idx_to_txn_type": {
+    "0": "transfer",
+    "1": "payment",
+    "2": "cash_withdrawal",
+    "3": "card_purchase"
+  },
+  "suspicious_threshold": 0.65,
+  "risk_temperature": 2.2,
+  "feature_names": [
+    "amount_log",
+    "hour_sin",
+    "hour_cos",
+    "is_new_device",
+    "geo_distance_km_scaled",
+    "recipient_blacklisted_signal",
+    "velocity_1h_scaled"
+  ],
+  "feature_mean": [
+    0.5002101063728333,
+    0.003866626648232341,
+    -0.060706302523612976,
+    0.125,
+    0.04660816118121147,
+    0.02500000037252903,
+    0.056083254516124725
+  ],
+  "feature_std": [
+    0.08518581092357635,
+    0.7049748301506042,
+    0.7066209316253662,
+    0.330719918012619,
+    0.11866780370473862,
+    0.1561262309551239,
+    0.11784817278385162
+  ],
+  "risk_feature_correlation": [
+    0.20619990873448604,
+    0.1257907952633879,
+    0.20758901744732525,
+    0.533984708820335,
+    0.21301439863384358,
+    0.34733409558807016,
+    0.1986623157750671
+  ]
+}

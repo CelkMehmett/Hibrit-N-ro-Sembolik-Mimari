@@ -1,0 +1,8 @@
+torch
+onnx
+onnxruntime
+numpy
+fastapi
+uvicorn
+pydantic
+
